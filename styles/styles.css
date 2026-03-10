@@ -1,0 +1,101 @@
+@font-face {
+    font-family: impact;
+    src: url(../fonts/Impacted2.0.ttf);
+}
+
+body {
+    background: rgb(159, 221, 159);
+
+}
+
+#wrapper {
+    border: 10px solid green;
+    border-radius: 20px;
+    width: 1024px;
+    margin: 40px auto;
+    box-shadow: 10px 10px darkgreen;
+    background: rgb(214, 241, 214);
+}
+
+h1 {
+    font-family: impact;
+    float: left;
+    margin-top: 50px;
+    margin-left: 100px;
+}
+
+
+main section {
+    width: 360px;
+    height: 360px;
+    background: rgb(197, 235, 219);
+    border: 12px solid rgb(1, 102, 31);
+    padding: 8px;
+
+    /*--- display inline --- */
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 35px;
+    margin-left: 76px;
+    
+
+    /* float 
+    float: left;
+    margin: 35px 0px 0px 76px;
+    */
+}
+
+header img {
+    float: left;
+}
+
+header {
+    height: 150px;
+    border-bottom: 3px solid rgb(0, 112, 24)
+}
+
+nav {
+    width: 100%;
+    background: rgb(0, 31, 0);
+    border-bottom: 5px solid #061f47;
+    border-top: 3px solid #061f47;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.75em;
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    margin: 0;
+}
+
+
+nav a {
+    color: white;
+}
+
+nav li {
+    display: flex;
+    height: 42px;
+    width: 25%;
+    align-items: center;
+    justify-content: center;
+}
+
+nav li:hover {
+    background: darkgreen;
+}
+
+#contact {
+    background: lightgrey;
+    width: 200px;
+    min-height: 200px;
+    padding: 10px;
+    border: 3px solid black;
+    position: fixed;
+    bottom: 0px;
+    right: 10px;
+}
